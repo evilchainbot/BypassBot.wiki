@@ -1,6 +1,3 @@
-# EvilBot
-An Evil Discord Bot made by EvilChain
-
 # Requirements
 * [Requirements Wiki](https://github.com/evilchainbot/BypassBot/wiki/Requirements)
 
