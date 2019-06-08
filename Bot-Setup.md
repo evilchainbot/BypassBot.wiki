@@ -1,11 +1,11 @@
 1. Open your browser and go to [Discord Developers](https://discordapp.com/developers/applications/)
-And create a new application and customize it to your likings.
+And create a new application.
 
-You should see something like this.
+Navigate to the bot settings.
 
 ![You should see something like this.](https://cdn.discordapp.com/attachments/586357375015976996/586783832733384704/1.png)
 
-Navigate to the bot settings
+Build A BOT
 
 And copy the token.
 
