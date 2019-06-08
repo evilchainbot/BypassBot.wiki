@@ -7,13 +7,13 @@ Navigate to the bot settings.
 
 Build A BOT
 
-And copy the token.
+Then copy the BOT token.
 
 After you copied the token proceed to the next step.
 
 ![](https://media.discordapp.net/attachments/586357375015976996/586783993501057024/2.png)
 
-2. Open the BypassBot directory and navigate to `settings.json` open it using a text editor.
+2. Open the BypassBot directory and navigate to `/config/settings.json` open it using a text editor.
 
 It should look like this
 
@@ -23,7 +23,7 @@ It should look like this
 
 4. Open your console go to BypassBot Directory.
 
-Type `node bot.js` into the console.
+Type `node bypassbot.js` into the console.
 
 The bot should now be running.
 
