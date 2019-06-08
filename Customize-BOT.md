@@ -1,0 +1,1 @@
+# Check [bypassbot.js](https://github.com/evilchainbot/BypassBot/blob/master/bypassbot.js)
